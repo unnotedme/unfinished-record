@@ -1,0 +1,18 @@
+id,jurisdiction,kind,title_en,title_fr,citation_en,citation_fr,url,current_to,checked,notes
+NS-human-rights-act,NS,act,Human Rights Act,,"R.S.N.S. 1989, c. 214",,https://nslegislature.ca/sites/default/files/legc/statutes/human%20rights.pdf,,2026-12-22,Title and chapter read from the Legislature's consolidated PDF.
+NS-accessibility-act,NS,act,Accessibility Act,,"S.N.S. 2017, c. 2",,https://nslegislature.ca/sites/default/files/legc/statutes/accessibility.pdf,,2026-12-22,Title and chapter read from the Legislature's consolidated PDF.
+ON-human-rights-code,ON,act,Human Rights Code,Code des droits de la personne,"R.S.O. 1990, c. H.19","L.R.O. 1990, chap. H.19",https://www.ontario.ca/laws/statute/90h19,2026-12-09,2026-12-22,e-Laws currency date as shown on the page.
+ON-aoda,ON,act,"Accessibility for Ontarians with Disabilities Act, 2005","Loi de 2005 sur l'accessibilité pour les personnes handicapées de l'Ontario","S.O. 2005, c. 11","L.O. 2005, chap. 11",https://www.ontario.ca/laws/statute/05a11,2026-12-09,2026-12-22,e-Laws currency date as shown on the page.
+BC-human-rights-code,BC,act,Human Rights Code,,"R.S.B.C. 1996, c. 210",,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/00_96210_01,2026-12-15,2026-12-22,Currency date as shown by BC Laws.
+BC-accessible-bc-act,BC,act,Accessible British Columbia Act,,"S.B.C. 2021, c. 19",,https://www.bclaws.gov.bc.ca/civix/document/id/complete/statreg/21019,2026-12-15,2026-12-22,Currency date as shown by BC Laws.
+NS-hrc,NS,commission,Nova Scotia Human Rights Commission,,,,https://humanrights.novascotia.ca/,,2026-12-22,
+ON-ohrc,ON,commission,Ontario Human Rights Commission,Commission ontarienne des droits de la personne,,,https://www.ohrc.on.ca/en,,2026-12-22,
+ON-hrto,ON,tribunal,Human Rights Tribunal of Ontario,Tribunal des droits de la personne de l'Ontario,,,https://tribunalsontario.ca/hrto/,,2026-12-22,
+BC-bchrt,BC,tribunal,BC Human Rights Tribunal,,,,https://www.bchrt.bc.ca/,,2026-12-22,
+BC-ohrc,BC,commission,BC's Office of the Human Rights Commissioner,,,,https://bchumanrights.ca/,,2026-12-22,
+MB-human-rights-code,MB,act,The Human Rights Code,Code des droits de la personne,C.C.S.M. c. H175,c. H175 de la C.P.L.M.,https://web2.gov.mb.ca/laws/statutes/ccsm/h175.php,2026-12-21,2026-12-23,"Title, chapter and currency read from Manitoba Laws; enacted SM 1987-88, c. 45, in force 10 Dec. 1987."
+MB-accessibility-act,MB,act,The Accessibility for Manitobans Act,,C.C.S.M. c. A1.7,,https://web2.gov.mb.ca/laws/statutes/ccsm/a001-7.php,2026-12-21,2026-12-23,"Read from Manitoba Laws; assented to December 5, 2013 (SM 2013, c. 40). French title not read yet."
+NB-human-rights-act,NB,act,Human Rights Act,Loi sur les droits de la personne,"2011, c.171","2011, ch. 171","https://laws.gnb.ca/en/document/cs/2011,%20c.171",2024-01-01,2026-12-23,"Title, chapter and currency read from the English and French pages of Acts and Regulations of New Brunswick."
+NB-accessibility-act,NB,act,Accessibility Act,Loi sur l’accessibilité,"2024, c.27","2024, ch. 27","https://laws.gnb.ca/en/document/cs/2024,%20c.27",2024-06-07,2026-12-23,"Assented to June 7, 2024; read from the English and French pages."
+NL-human-rights-act,NL,act,"Human Rights Act, 2010",,SNL2010 c. H-13.1,,https://assembly.nl.ca/legislation/sr/statutes/h13-1.htm,,2026-12-23,"Read from the House of Assembly's consolidated statute; assented to June 24, 2010, amended 2013 c16 s25 and 2013 c23."
+NL-accessibility-act,NL,act,Accessibility Act,,SNL2021 c. A-1.001,,https://www.assembly.nl.ca/legislation/sr/statutes/a01-001.htm,,2026-12-23,"Read from the House of Assembly's consolidated statute; assented to November 4, 2021. The page notes that s. 2(1)(o)(v) is not in force."

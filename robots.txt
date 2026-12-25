@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://unnotedme.github.io/unfinished-record/sitemap.xml
